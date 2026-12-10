@@ -6,13 +6,13 @@ title-block-style: none
 
 My research focuses on quantum many-body systems in AMO and condensed-matter physics, at the interface of theory and experiment.
 
-I am a graduate student at MIT. I studied physics and mathematics at Harvard University.
+I am a graduate student at MIT. I studied physics and mathematics at Harvard University as an undergraduate.
 
 My recent works include
 
-* experiments on many-body dynamics in NV centers, with [Professor Norman Yao's group](https://yao.physics.harvard.edu).
+* [experiments on many-body dynamics in NV centers](publications.qmd#solid-state-defects).
 * quantum simulation with ultracold atoms.
-* laser cooling and trapping of molecules, with [Professor John Doyle's group](https://projects.iq.harvard.edu/jdoyle).
+* [laser cooling and trapping of molecules](publications.qmd#ultracold-molecules).
 
 ---
 
